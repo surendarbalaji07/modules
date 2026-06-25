@@ -1,0 +1,148 @@
+#module: a module in python is a single python file is consists python code
+#it typically consists of functions,clases and attributes and variables that can be used in other python scripts or programs
+ #examples: math.py,random.py or mymodule.py
+
+#package : a package in python is a directry containing one or more python modules and an__init__.py file
+#the __init__.py file is empty or contain initilization code for the package
+#examples of package include: numpy,pandas or zango
+
+#library : libraries can consits of multiple modules and packages , organized to serve a particular purpose or domain
+#examples of libraries include : request,numpy,pandas,matplotlib
+
+#note: every python file is a module and import is a keyword and every python file is saved internally with variable name as
+#main
+
+#modules
+'''def greetings(name):
+    print("welcome",name)'''
+
+'''a=int(input("a value"))
+b=int(input("b value"))
+print("the sum is",a+b)'''
+
+'''details={"idnos":[10,20,30],
+         "names":["suri","lohith","anand"],
+         "marks":[70,80,90]}'''
+
+'''if __name__=="__main__":
+    a=[10,20,30,40,50]
+    #a.append("code")
+    a.extend("code")
+    print(a)'''
+
+'''def dummy():
+    if __name__=="__main__":
+        print("this program runs as script")
+    else:
+        print("this program runs as module")
+dummy()'''
+
+#math module
+'''import math
+print(math.pi)
+print(math.pi*3)
+print(math.sqrt(2))
+print(math.pow(2,2))
+print(math.log(10))
+print(math.sin(30))
+print(math.cos(60))
+print(math.tan(45))
+print(math.ceil(6.9))
+print(math.ceil(0.4))
+print(math.floor(4.9))
+print(math.factorial(5))'''
+
+#from keyword
+'''from math import pi,sqrt,log
+print(pi)
+print(sqrt(2))
+print(log(20))'''
+
+#sys module
+'''import sys
+print(sys.path)
+
+for i in sys.path:
+    print(i)'''
+
+#os module
+'''import os
+print(os.path)
+print(os.getcwd())
+print(os.listdir())
+print(os.mkdir("june24"))
+print(os.chdir())'''
+
+#random module: to generate random number in python,randint function is used this function is defined in random module
+# python defines a set of functions that are used to generate or manupulate random numbers to the random module
+'''import random
+a=random.sample(range(10,40),5)
+print(a)
+
+#randint()
+import random
+a=random.randint(20,50)
+print(a)
+
+#choice()
+import random
+a=[10,20,30,40,50]
+b=random.choice(a)
+print(b)'''
+
+'''import random                                 #task
+while True:
+    a=int(input("roll of dice is: "))
+    b=random.sample(range(1,7),1)
+    print(b)
+    x=input("want to continue: ")
+    if x=="yes":
+        pass
+    else:
+        break'''
+
+#calender module
+'''import calendar
+year=2026
+month=6
+print(calendar.month(year,month))'''
+
+'''import calendar
+year=2026
+print(calendar.calendar(year))'''
+
+'''import calendar
+year=int(input("enter the year"))
+month=int(input("enter the month"))
+print(calendar.month(year,month))'''
+
+#date & time
+'''from datetime import date
+a=date.today()
+print(a)'''
+
+'''import datetime
+a=datetime.datetime.now()
+print(a)'''
+
+#epoich time
+'''import time
+a=time.time()
+print(a)
+
+b=time.localtime(a)    #conversion of epoich time to localtime
+print(b)
+
+print(f"today date is {b.tm_mday}-{b.tm_mon}-{b.tm_year}")    #convesrion of localtime to humanreadable time
+
+print(f" today time is {b.tm_hour}hours:{b.tm_min}min:{b.tm_sec}sec")'''
+
+#casestudy
+'''import random
+import time
+for i in range(0,10):
+    a=random.randint(0,9)
+    b=time.sleep(2)
+    print(a)'''
+
+
